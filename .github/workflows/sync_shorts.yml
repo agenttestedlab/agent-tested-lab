@@ -1,0 +1,41 @@
+name: Sync Agent Tested Lab Shorts
+
+on:
+  schedule:
+    - cron: '0 13 * * *' # Daily around 8:00 AM ET (13:00 UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Fetch new @AgentTestedLab Shorts and update episodes.json
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/sync_episodes.py
+
+      - name: Commit & push if episodes.json changed
+        run: |
+          if [ -n "$(git status --porcelain docs/episodes.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add docs/episodes.json godot_project/data/episodes.json
+            git commit -m "chore: auto-sync new @AgentTestedLab Shorts"
+            git push
+          else
+            echo "No new Shorts to add."
+          fi
