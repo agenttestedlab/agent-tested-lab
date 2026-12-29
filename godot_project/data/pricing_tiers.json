@@ -1,0 +1,47 @@
+{
+  "product_id": "com.agenttestedlab.game.propack",
+  "type": "non_consumable",
+  "strategy": "Purchasing Power Parity (PPP) regional pricing",
+  "tiers": [
+    {
+      "region": "United States",
+      "currency": "USD",
+      "price": 4.99
+    },
+    {
+      "region": "Canada",
+      "currency": "CAD",
+      "price": 6.99
+    },
+    {
+      "region": "United Kingdom",
+      "currency": "GBP",
+      "price": 4.49
+    },
+    {
+      "region": "Eurozone",
+      "currency": "EUR",
+      "price": 4.99
+    },
+    {
+      "region": "Australia",
+      "currency": "AUD",
+      "price": 7.99
+    },
+    {
+      "region": "Brazil",
+      "currency": "BRL",
+      "price": 14.9
+    },
+    {
+      "region": "Mexico",
+      "currency": "MXN",
+      "price": 49.0
+    },
+    {
+      "region": "India",
+      "currency": "INR",
+      "price": 149.0
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "channel": {
+    "name": "Agent Tested",
+    "handle": "@AgentTestedLab",
+    "channel_id": "UCRCV1J-dvQ7Gko4dAy4Dd7Q",
+    "url": "https://youtube.com/@agenttestedlab",
+    "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRCV1J-dvQ7Gko4dAy4Dd7Q"
+  },
+  "updated_at": "2026-12-28T00:00:00Z",
+  "episodes": [
+    {
+      "id": "penny-drop",
+      "video_id": "wj5wCEX4SVQ",
+      "template": "penny",
+      "icon": "🪙",
+      "category": "Aerodynamics",
+      "title": "Drop a Penny Off a Skyscraper",
+      "short_title": "Penny Drop",
+      "summary": "Air drag balances gravity after about 50 ft. Does height turn a penny into a bullet?",
+      "video_url": "https://www.youtube.com/shorts/wj5wCEX4SVQ",
+      "choices": [
+        "Deadly bullet",
+        "Just a sting (~25 mph)"
+      ],
+      "correct_index": 1,
+      "verdict_title": "Not deadly — tops out around 25 mph",
+      "verdict_text": "A penny is light and flat, so air pushes back hard. After ~50 ft drag balances gravity at ~25 mph—like a fast bike, not a bullet. A taller building gives the same top speed.",
+      "stats": [
+        "~50 ft to max speed",
+        "25 mph terminal velocity",
+        "Stings, won't kill"
+      ]
+    },
+    {
+      "id": "bridge-snap",
+      "video_id": "gqrSMBxqIqQ",
+      "template": "bridge",
+      "icon": "🌉",
+      "category": "Structures",
+      "title": "Suspension Bridge Cable Snap",
+      "short_title": "Bridge Snap",
+      "summary": "A 200M-lb main cable snaps at rush hour. Does the bridge collapse or hold?",
+      "video_url": "https://www.youtube.com/shorts/gqrSMBxqIqQ",
+      "choices": [
+        "Instant collapse",
+        "Survives (27,000 wires)"
+      ],
+      "correct_index": 1,
+      "verdict_title": "One snap almost never means collapse",
+      "verdict_text": "Remaining cables take extra load and hangers can unzip—but real bridge cables hold up to 27,000 individual wires, so one snap almost never takes the bridge down.",
+      "stats": [
+        "200M lbs tension",
+        "27,000 wires",
+        "2x neighbor load"
+      ]
+    },
+    {
+      "id": "xmas-lights",
+      "video_id": "yUXVkEfExNI",
+      "template": "lights",
+      "icon": "💡",
+      "category": "Electrical",
+      "title": "10,000 Christmas Lights, 1 Outlet",
+      "short_title": "10,000 Lights",
+      "summary": "Plug 10,000 bulbs into one 1,440 W outlet. What breaks first?",
+      "video_url": "https://www.youtube.com/shorts/yUXVkEfExNI",
+      "choices": [
+        "All light up fine",
+        "Breaker trips first"
+      ],
+      "correct_index": 1,
+      "verdict_title": "Old bulbs blow the breaker at ~4,000 W",
+      "verdict_text": "100 old bulbs pull ~40 W (10,000 ≈ 4,000 W), far past a 1,440 W circuit—so the breaker trips on purpose. LEDs drop 10,000 bulbs near 500 W, just split the runs so the first strand fuse survives.",
+      "stats": [
+        "1,440 W limit",
+        "4,000 W old bulbs",
+        "500 W LEDs"
+      ]
+    },
+    {
+      "id": "hundred-chargers",
+      "video_id": "AZqpChWjOrk",
+      "template": "chargers",
+      "icon": "🔋",
+      "category": "Electronics",
+      "title": "Charge a Phone With 100 Chargers",
+      "short_title": "100 Chargers",
+      "summary": "100 chargers at 20 W each = 2,000 W. Turbo charge or just hot?",
+      "video_url": "https://www.youtube.com/shorts/AZqpChWjOrk",
+      "choices": [
+        "2,000 W turbo charge",
+        "Same speed, gets hot"
+      ],
+      "correct_index": 1,
+      "verdict_title": "Same speed — gatekeeper chip slams the gate",
+      "verdict_text": "A tiny chip inside your phone only lets in what the battery can handle. It charges at the same speed, gets hot, and one cable can start to soften.",
+      "stats": [
+        "20 W / charger",
+        "2,000 W theoretical",
+        "Chip clamps input"
+      ]
+    },
+    {
+      "id": "fork-microwave",
+      "video_id": "xCZJo-xxfA0",
+      "template": "microwave",
+      "icon": "🍴",
+      "category": "Electromagnetism",
+      "title": "Put a Fork in the Microwave",
+      "short_title": "Fork vs Spoon",
+      "summary": "Microwaves bounce off metal. Does the fork melt first or spark around it?",
+      "video_url": "https://www.youtube.com/shorts/xCZJo-xxfA0",
+      "choices": [
+        "Fork melts down",
+        "Sparks scorch around it"
+      ],
+      "correct_index": 1,
+      "verdict_title": "Mini lightning scorches the stuff around it",
+      "verdict_text": "Sharp fork tips squeeze energy until the air breaks down and sparks jump, scorching food, paper, or paint before the fork ever melts. Never test it IRL!",
+      "stats": [
+        "Sharp tips focus energy",
+        "Mini lightning arcs",
+        "Never test IRL"
+      ]
+    },
+    {
+      "id": "everyone-jumps",
+      "video_id": "bV1rL5gotig",
+      "template": "earth",
+      "icon": "🌍",
+      "category": "Planetary Physics",
+      "title": "Everyone on Earth Jumps at Once",
+      "short_title": "8B Jump",
+      "summary": "8 billion people jump together. Earthquake or nothing?",
+      "video_url": "https://www.youtube.com/shorts/bV1rL5gotig",
+      "choices": [
+        "Massive earthquake",
+        "Barely budges (< 1 atom)"
+      ],
+      "correct_index": 1,
+      "verdict_title": "Less than the width of an atom",
+      "verdict_text": "8 billion people weigh about as much as one small mountain, and half are on the other side pushing the opposite way. Your knees feel more than Earth does.",
+      "stats": [
+        "8B ≈ 1 mountain",
+        "< 1 atom shift",
+        "Forces cancel out"
+      ]
+    },
+    {
+      "id": "elves-stress-test",
+      "video_id": "Ac_LNmTkn9k",
+      "template": "quiz",
+      "icon": "🧝",
+      "category": "Materials",
+      "title": "Elves Stress-Test Every Toy",
+      "short_title": "Elf Stress Test",
+      "summary": "Elves pull a toy harder and harder on purpose. Does it spring back, stay bent, or snap?",
+      "video_url": "https://www.youtube.com/shorts/Ac_LNmTkn9k",
+      "choices": [
+        "Springs back forever",
+        "Bends, then snaps at its limit"
+      ],
+      "correct_index": 1,
+      "verdict_title": "Stretch, bend, snap — in that order",
+      "verdict_text": "At first a toy stretches a little and springs back. Pull too far and it stays bent forever; pull even harder and it snaps. That breaking point tells the elves if a toy survives Christmas morning.",
+      "stats": [
+        "Elastic = springs back",
+        "Yield = stays bent",
+        "Snap = breaking point"
+      ]
+    },
+    {
+      "id": "no-insulation",
+      "video_id": "jl5cdReZakA",
+      "template": "quiz",
+      "icon": "🏠",
+      "category": "Heat Transfer",
+      "title": "House With No Insulation",
+      "short_title": "No Insulation",
+      "summary": "Your heater fights the whole outdoors. Does the bill barely move or double?",
+      "video_url": "https://www.youtube.com/shorts/jl5cdReZakA",
+      "choices": [
+        "Bill barely changes",
+        "Bill could double or worse"
+      ],
+      "correct_index": 1,
+      "verdict_title": "Heat pours straight through the walls",
+      "verdict_text": "Heat always moves from warm to cold, and insulation just slows the escape. Without it, heat pours through walls and roof, the bill could double or worse, and cold spots collect condensation and mold.",
+      "stats": [
+        "Heat: warm to cold",
+        "Bill could 2x+",
+        "Condensation + mold"
+      ]
+    },
+    {
+      "id": "gingerbread-snow",
+      "video_id": "KoDkv2o7ucI",
+      "template": "quiz",
+      "icon": "🍪",
+      "category": "Structures",
+      "title": "Gingerbread House Holds Real Snow",
+      "short_title": "Gingerbread Snow",
+      "summary": "4 inches of wet snow is about 2 lb on a cookie roof. What fails first?",
+      "video_url": "https://www.youtube.com/shorts/KoDkv2o7ucI",
+      "choices": [
+        "Gingerbread panels crush",
+        "Icing joints slip first"
+      ],
+      "correct_index": 1,
+      "verdict_title": "The icing joints are the weak point",
+      "verdict_text": "The panels might survive, but snow pushes both roof panels outward and melting snow softens the icing. One corner slips first, then the whole roof slides off.",
+      "stats": [
+        "4 in snow ≈ 2 lb",
+        "Like a water bottle",
+        "Joints fail first"
+      ]
+    },
+    {
+      "id": "hundred-ornaments",
+      "video_id": "4vp-IiVzvvI",
+      "template": "quiz",
+      "icon": "🎄",
+      "category": "Structures",
+      "title": "100 Ornaments on One Branch",
+      "short_title": "100 Ornaments",
+      "summary": "100 glass ornaments is roughly 9 lb on one branch. Where does it break?",
+      "video_url": "https://www.youtube.com/shorts/4vp-IiVzvvI",
+      "choices": [
+        "Snaps in the middle",
+        "Tears at the trunk, tree may tip"
+      ],
+      "correct_index": 1,
+      "verdict_title": "It tears where it meets the trunk",
+      "verdict_text": "At 10 ornaments the branch sags, at 50 it bends like a diving board. It probably tears at the trunk joint, and with all that weight on one side the whole tree can tip over first.",
+      "stats": [
+        "100 ≈ 9 lb",
+        "Bends like a diving board",
+        "Tree can tip first"
+      ]
+    },
+    {
+      "id": "phone-skyscraper",
+      "video_id": "4jiJUYb0K5M",
+      "template": "quiz",
+      "icon": "📱",
+      "category": "Aerodynamics",
+      "title": "Drop Your Phone From a Skyscraper",
+      "short_title": "Phone Drop",
+      "summary": "A tumbling phone falls from a skyscraper. 60 mph or 120 mph at the bottom?",
+      "video_url": "https://www.youtube.com/shorts/4jiJUYb0K5M",
+      "choices": [
+        "120 mph",
+        "Tops out near 60 mph"
+      ],
+      "correct_index": 1,
+      "verdict_title": "Air caps it near 60 mph — screen still shatters",
+      "verdict_text": "Air push balances gravity after about 5 seconds, so a tumbling phone tops out near 60 mph, highway speed. Concrete stops it in a blink and the screen takes the whole crash.",
+      "stats": [
+        "~5 s to top speed",
+        "~60 mph terminal",
+        "Screen shatters"
+      ]
+    },
+    {
+      "id": "lightning-car",
+      "video_id": "SLYtiljwok4",
+      "template": "quiz",
+      "icon": "⚡",
+      "category": "Electrical",
+      "title": "Lightning Strikes Your Car",
+      "short_title": "Lightning Car",
+      "summary": "A bolt hotter than the Sun hits your car. Safe inside, or fried?",
+      "video_url": "https://www.youtube.com/shorts/SLYtiljwok4",
+      "choices": [
+        "Fried inside",
+        "Safe inside — shell carries it around"
+      ],
+      "correct_index": 1,
+      "verdict_title": "The metal shell carries charge around you",
+      "verdict_text": "Charge races over the metal shell like a cage and into the ground, taking the easy metal path instead of through you. Rubber tires are not what saves you — stay inside, hands off metal.",
+      "stats": [
+        "Metal shell = cage",
+        "Tires don't save you",
+        "Stay inside"
+      ]
+    }
+  ]
+}
