@@ -20,8 +20,20 @@ def slugify(text: str) -> str:
 
 
 def fetch_rss_entries():
-    r = requests.get(RSS_URL, timeout=20)
-    r.raise_for_status()
+    import time
+    headers = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"}
+    last_err = None
+    for attempt in range(5):
+        try:
+            r = requests.get(RSS_URL, timeout=20, headers=headers)
+            r.raise_for_status()
+            break
+        except Exception as e:
+            last_err = e
+            if attempt == 4:
+                print(f"RSS unavailable after retries ({e}); keeping existing episodes, exiting clean.")
+                return []
+            time.sleep(5 * (attempt + 1))
     root = ET.fromstring(r.text)
     ns = {
         "atom": "http://www.w3.org/2005/Atom",
