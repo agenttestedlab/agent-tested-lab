@@ -91,25 +91,25 @@ body {
 		</noscript>
 
 		<div id="status">
-			<img id="status-splash" src="atl-v46.png?v=46" alt="">
+			<img id="status-splash" src="atl-v47.png?v=47" alt="">
 			<progress id="status-progress"></progress>
 			<div id="status-notice"></div>
 		</div>
 
-		<script src="atl-v46.js?v=46"></script>
+		<script src="atl-v47.js?v=47"></script>
 <script>
-// v46 cache-bust + split-wasm loader. Assets use versioned names (atl-v46.*)
+// v47 cache-bust + split-wasm loader. Assets use versioned names (atl-v47.*)
 // so a stale cached build can never mix with this index.html. The engine
-// fetches 'atl-v46.wasm'; intercept it (query string or not), download all four
+// fetches 'atl-v47.wasm'; intercept it (query string or not), download all four
 // ~8.8MB parts fresh, concatenate, return as one application/wasm Response.
 (function () {
 	const origFetch = window.fetch.bind(window);
 	window.fetch = async function (input, init) {
 		const url = typeof input === 'string' ? input : (input && input.url) || '';
-		if (!/(^|\/)atl-v46\.wasm($|\?)/.test(url)) {
+		if (!/(^|\/)atl-v47\.wasm($|\?)/.test(url)) {
 			return origFetch(input, init);
 		}
-		const parts = ['atl-v46.wasm.part1?v=46', 'atl-v46.wasm.part2?v=46', 'atl-v46.wasm.part3?v=46', 'atl-v46.wasm.part4?v=46'];
+		const parts = ['atl-v47.wasm.part1?v=47', 'atl-v47.wasm.part2?v=47', 'atl-v47.wasm.part3?v=47', 'atl-v47.wasm.part4?v=47'];
 		const buffers = await Promise.all(parts.map(async (part) => {
 			const res = await origFetch(part, { cache: 'no-cache' });
 			if (!res.ok) {
@@ -135,7 +135,7 @@ body {
 }());
 </script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"ensureCrossOriginIsolationHeaders":true,"executable":"atl-v46","experimentalVK":false,"fileSizes":{"atl-v46.pck":452864,"atl-v46.wasm":35376909},"focusCanvas":true,"gdextensionLibs":[]};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"ensureCrossOriginIsolationHeaders":true,"executable":"atl-v47","experimentalVK":false,"fileSizes":{"atl-v47.pck":457200,"atl-v47.wasm":35376909},"focusCanvas":true,"gdextensionLibs":[]};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
