@@ -69,7 +69,7 @@ def build_pack_with_gemini(entry, transcript: str):
 Return ONLY valid JSON with these exact keys:
 - id (lowercase slug string)
 - video_id ("{entry['video_id']}")
-- template (one of: "penny", "bridge", "lights", "chargers", "microwave", "earth", "quiz")
+- template (one of: "penny", "bridge", "lights", "chargers", "microwave", "earth", "plane", "car", "snow", "workshop", "quiz")
 - icon (one single emoji)
 - category (short 1-2 word label, e.g. "Physics", "Electrical", "Structures")
 - title (concise title)
@@ -107,7 +107,7 @@ Transcript: {transcript or '(no transcript available; infer cautiously from titl
 
 REQUIRED_STR = ["id", "template", "icon", "category", "title", "short_title",
                 "summary", "verdict_title", "verdict_text"]
-TEMPLATES = {"penny", "bridge", "lights", "chargers", "microwave", "earth", "quiz"}
+TEMPLATES = {"penny", "bridge", "lights", "chargers", "microwave", "earth", "plane", "car", "snow", "workshop", "quiz"}
 
 
 def validate_pack(pack, entry):
@@ -150,10 +150,45 @@ def fallback_pack(entry):
         "choices": ["Holds up / Safe", "Fails / Breaks first"],
         "correct_index": 0,
         "verdict_title": "Watch the Short to check the physics!",
-        "verdict_text": "Auto-imported via RSS. Add GEMINI_API_KEY in GitHub Secrets for full transcript verdicts.",
+        "verdict_text": "Watch the Short for the full science, then run the level again.",
         "stats": ["Auto-synced", "@AgentTestedLab", "Daily Test"],
     }
 
+
+ARCH_MAP = [
+    (("plane", "aircraft", "cabin", "flight"), "rooftop", "falling-drop", "falling", "wind", "CABIN PRESSURE", "star"),
+    (("oil", "engine", "car"), "highway", "cable-climb", "heat", "heat", "ENGINE HEAT", "oil"),
+    (("lightning",), "highway", "storm-highway", "bolts", "bolt", "LIGHTNING", "charge"),
+    (("bridge",), "bridge", "cable-span", "swing", "snap", "CABLE STRESS", "wire"),
+    (("gingerbread",), "house", "cookie-crumble", "crumble", "sparks", "SNOW LOAD", "cookie"),
+    (("microwave", "fork"), "house", "turntable", "rotate", "sparks", "SPARKS", "spark"),
+    (("charger",), "rooftop", "cable-climb", "heat", "sparks", "HEAT", "charge"),
+    (("christmas", "lights"), "house", "wire-run", "breaker", "sparks", "OVERLOAD", "bulb"),
+]
+
+def embedded_spec(pack, order):
+    """Level spec shipped inside episode pack; game prefers it over auto-spec."""
+    title = pack.get("title", "").lower()
+    setting, arch, mech, hazard, label, collect = "rooftop", "vertical-drop", "wind", "wind", "AIR DRAG", "star"
+    for keys, st, ar, me, hz, lb, co in ARCH_MAP:
+        if any(k in title for k in keys):
+            setting, arch, mech, hazard, label, collect = st, ar, me, hz, lb, co
+            break
+    ci = pack.get("correct_index", 0)
+    return {"episode_id": pack["id"], "archetype": arch, "mechanic": mech,
+            "seed": 1000 + order, "setting": setting,
+            "theme": {"sky": "#8EC9E8", "far": "#7C8DA6", "platform": "#3B4756",
+                      "platform_top": "#E85D26", "accent": "#F2C230", "ink": "#22262B"},
+            "collectible": {"name": collect, "color": "#F2C230"},
+            "hazard": {"type": hazard, "label": label, "strength": 260 if hazard == "wind" else 1},
+            "question": pack.get("summary", pack.get("title", "What happens?")),
+            "choices": [str(c).upper() for c in pack.get("choices", ["YES", "NO"])][:2],
+            "correct_index": ci, "correct_route": "upper" if order % 2 == 0 else "lower",
+            "verdict_title": pack.get("verdict_title", ""), "verdict_text": pack.get("verdict_text", ""),
+            "wrong_consequence": "That path was the wrong prediction - head back and take the other route.",
+            "signs": ["NEW TEST SITE", "CHOOSE YOUR PATH = YOUR PREDICTION"],
+            "segments": 8, "difficulty": 2, "order": order, "world": order // 3,
+            "final_test": order % 3 == 2}
 
 def main():
     with open(EPISODES_PATH, "r", encoding="utf-8") as f:
@@ -174,7 +209,13 @@ def main():
             print(f"Gemini parse failed for {entry['video_id']}: {e}")
         if not pack:
             pack = fallback_pack(entry)
-        catalog["episodes"].insert(0, pack)
+        # unique slug (FeedSync dedupes by id; collision would drop episode)
+        used = {ep.get("id") for ep in catalog.get("episodes", [])}
+        base_id, n = pack["id"], 2
+        while pack["id"] in used:
+            pack["id"] = f"{base_id}-{n}"; n += 1
+        pack["spec"] = embedded_spec(pack, len(catalog.get("episodes", [])))
+        catalog["episodes"].append(pack)
         existing_ids.add(entry["video_id"])
         added += 1
         print(f"Added: {pack['title']} ({entry['video_id']})")
