@@ -6,7 +6,7 @@
     "url": "https://youtube.com/@agenttestedlab",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRCV1J-dvQ7Gko4dAy4Dd7Q"
   },
-  "updated_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-30T13:51:29Z",
   "episodes": [
     {
       "id": "penny-drop",
@@ -283,6 +283,95 @@
         "Tires don't save you",
         "Stay inside"
       ]
+    },
+    {
+      "id": "plane-door",
+      "video_id": "y-eUBsjEUSU",
+      "template": "plane",
+      "icon": "✈️",
+      "category": "Pressure",
+      "title": "Open a Plane Door Mid-Flight",
+      "short_title": "Plane Door",
+      "summary": "You yank the plane door mid-flight. Sucked out, or stuck shut?",
+      "video_url": "https://www.youtube.com/shorts/y-eUBsjEUSU",
+      "choices": [
+        "Sucked out",
+        "Stuck shut — pressure pins it"
+      ],
+      "correct_index": 1,
+      "verdict_title": "Stuck shut — pressure pins it like a plug",
+      "verdict_text": "The door is bigger than the hole, like a plug. Cabin pressure pushes it into its frame with about 9,000 pounds of force, so it wedges tighter instead of opening. It only opens normally on the ground or at low altitude, where the pressure difference is small.",
+      "stats": [
+        "~9,000 lbs pinning it",
+        "Door bigger than the hole",
+        "Danger: ground / low altitude"
+      ]
+    },
+    {
+      "id": "what-if-you-drove-your-car-with-no-oil-s",
+      "video_id": "NnNfbvPtqZs",
+      "template": "quiz",
+      "icon": "🧪",
+      "category": "New Short",
+      "title": "What if you drove your car with no oil?",
+      "short_title": "New Test",
+      "summary": "Fresh experiment synced automatically from @AgentTestedLab!",
+      "video_url": "https://www.youtube.com/shorts/NnNfbvPtqZs",
+      "choices": [
+        "Holds up / Safe",
+        "Fails / Breaks first"
+      ],
+      "correct_index": 0,
+      "verdict_title": "Watch the Short to check the physics!",
+      "verdict_text": "Watch the Short for the full science, then run the level again.",
+      "stats": [
+        "Auto-synced",
+        "@AgentTestedLab",
+        "Daily Test"
+      ],
+      "spec": {
+        "episode_id": "what-if-you-drove-your-car-with-no-oil-s",
+        "archetype": "cable-climb",
+        "mechanic": "heat",
+        "seed": 1013,
+        "setting": "highway",
+        "theme": {
+          "sky": "#8EC9E8",
+          "far": "#7C8DA6",
+          "platform": "#3B4756",
+          "platform_top": "#E85D26",
+          "accent": "#F2C230",
+          "ink": "#22262B"
+        },
+        "collectible": {
+          "name": "oil",
+          "color": "#F2C230"
+        },
+        "hazard": {
+          "type": "heat",
+          "label": "ENGINE HEAT",
+          "strength": 1
+        },
+        "question": "Fresh experiment synced automatically from @AgentTestedLab!",
+        "choices": [
+          "HOLDS UP / SAFE",
+          "FAILS / BREAKS FIRST"
+        ],
+        "correct_index": 0,
+        "correct_route": "lower",
+        "verdict_title": "Watch the Short to check the physics!",
+        "verdict_text": "Watch the Short for the full science, then run the level again.",
+        "wrong_consequence": "That path was the wrong prediction - head back and take the other route.",
+        "signs": [
+          "NEW TEST SITE",
+          "CHOOSE YOUR PATH = YOUR PREDICTION"
+        ],
+        "segments": 8,
+        "difficulty": 2,
+        "order": 13,
+        "world": 4,
+        "final_test": false
+      }
     }
   ]
 }
