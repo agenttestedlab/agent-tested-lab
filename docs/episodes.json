@@ -6,7 +6,7 @@
     "url": "https://youtube.com/@agenttestedlab",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRCV1J-dvQ7Gko4dAy4Dd7Q"
   },
-  "updated_at": "2026-12-30T13:51:29Z",
+  "updated_at": "2026-12-31T13:53:25Z",
   "episodes": [
     {
       "id": "penny-drop",
@@ -370,6 +370,138 @@
         "difficulty": 2,
         "order": 13,
         "world": 4,
+        "final_test": false
+      }
+    },
+    {
+      "id": "what-if-your-brakes-got-red-hot-shorts",
+      "video_id": "Bb_y3T2atnA",
+      "template": "quiz",
+      "icon": "🧪",
+      "category": "New Short",
+      "title": "What if your brakes got red hot?",
+      "short_title": "New Test",
+      "summary": "Fresh experiment synced automatically from @AgentTestedLab!",
+      "video_url": "https://www.youtube.com/shorts/Bb_y3T2atnA",
+      "choices": [
+        "Holds up / Safe",
+        "Fails / Breaks first"
+      ],
+      "correct_index": 0,
+      "verdict_title": "Watch the Short to check the physics!",
+      "verdict_text": "Watch the Short for the full science, then run the level again.",
+      "stats": [
+        "Auto-synced",
+        "@AgentTestedLab",
+        "Daily Test"
+      ],
+      "spec": {
+        "episode_id": "what-if-your-brakes-got-red-hot-shorts",
+        "archetype": "vertical-drop",
+        "mechanic": "wind",
+        "seed": 1014,
+        "setting": "rooftop",
+        "theme": {
+          "sky": "#8EC9E8",
+          "far": "#7C8DA6",
+          "platform": "#3B4756",
+          "platform_top": "#E85D26",
+          "accent": "#F2C230",
+          "ink": "#22262B"
+        },
+        "collectible": {
+          "name": "star",
+          "color": "#F2C230"
+        },
+        "hazard": {
+          "type": "wind",
+          "label": "AIR DRAG",
+          "strength": 260
+        },
+        "question": "Fresh experiment synced automatically from @AgentTestedLab!",
+        "choices": [
+          "HOLDS UP / SAFE",
+          "FAILS / BREAKS FIRST"
+        ],
+        "correct_index": 0,
+        "correct_route": "upper",
+        "verdict_title": "Watch the Short to check the physics!",
+        "verdict_text": "Watch the Short for the full science, then run the level again.",
+        "wrong_consequence": "That path was the wrong prediction - head back and take the other route.",
+        "signs": [
+          "NEW TEST SITE",
+          "CHOOSE YOUR PATH = YOUR PREDICTION"
+        ],
+        "segments": 8,
+        "difficulty": 2,
+        "order": 14,
+        "world": 4,
+        "final_test": true
+      }
+    },
+    {
+      "id": "what-happens-if-you-turn-your-heat-off-i",
+      "video_id": "mzGAG-M1LUo",
+      "template": "quiz",
+      "icon": "🧪",
+      "category": "New Short",
+      "title": "What happens if you turn your heat off in winter?",
+      "short_title": "New Test",
+      "summary": "Fresh experiment synced automatically from @AgentTestedLab!",
+      "video_url": "https://www.youtube.com/shorts/mzGAG-M1LUo",
+      "choices": [
+        "Holds up / Safe",
+        "Fails / Breaks first"
+      ],
+      "correct_index": 0,
+      "verdict_title": "Watch the Short to check the physics!",
+      "verdict_text": "Watch the Short for the full science, then run the level again.",
+      "stats": [
+        "Auto-synced",
+        "@AgentTestedLab",
+        "Daily Test"
+      ],
+      "spec": {
+        "episode_id": "what-happens-if-you-turn-your-heat-off-i",
+        "archetype": "vertical-drop",
+        "mechanic": "wind",
+        "seed": 1015,
+        "setting": "rooftop",
+        "theme": {
+          "sky": "#8EC9E8",
+          "far": "#7C8DA6",
+          "platform": "#3B4756",
+          "platform_top": "#E85D26",
+          "accent": "#F2C230",
+          "ink": "#22262B"
+        },
+        "collectible": {
+          "name": "star",
+          "color": "#F2C230"
+        },
+        "hazard": {
+          "type": "wind",
+          "label": "AIR DRAG",
+          "strength": 260
+        },
+        "question": "Fresh experiment synced automatically from @AgentTestedLab!",
+        "choices": [
+          "HOLDS UP / SAFE",
+          "FAILS / BREAKS FIRST"
+        ],
+        "correct_index": 0,
+        "correct_route": "lower",
+        "verdict_title": "Watch the Short to check the physics!",
+        "verdict_text": "Watch the Short for the full science, then run the level again.",
+        "wrong_consequence": "That path was the wrong prediction - head back and take the other route.",
+        "signs": [
+          "NEW TEST SITE",
+          "CHOOSE YOUR PATH = YOUR PREDICTION"
+        ],
+        "segments": 8,
+        "difficulty": 2,
+        "order": 15,
+        "world": 5,
         "final_test": false
       }
     }
