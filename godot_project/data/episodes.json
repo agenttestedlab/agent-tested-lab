@@ -6,7 +6,7 @@
     "url": "https://youtube.com/@agenttestedlab",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRCV1J-dvQ7Gko4dAy4Dd7Q"
   },
-  "updated_at": "2026-12-31T13:53:25Z",
+  "updated_at": "2027-01-01T13:50:41Z",
   "episodes": [
     {
       "id": "penny-drop",
@@ -503,6 +503,138 @@
         "order": 15,
         "world": 5,
         "final_test": false
+      }
+    },
+    {
+      "id": "what-if-an-incursion-happened-in-real-li",
+      "video_id": "EPmy8cBAygM",
+      "template": "quiz",
+      "icon": "🧪",
+      "category": "New Short",
+      "title": "What if an incursion happened in real life?",
+      "short_title": "New Test",
+      "summary": "Fresh experiment synced automatically from @AgentTestedLab!",
+      "video_url": "https://www.youtube.com/shorts/EPmy8cBAygM",
+      "choices": [
+        "Holds up / Safe",
+        "Fails / Breaks first"
+      ],
+      "correct_index": 0,
+      "verdict_title": "Watch the Short to check the physics!",
+      "verdict_text": "Watch the Short for the full science, then run the level again.",
+      "stats": [
+        "Auto-synced",
+        "@AgentTestedLab",
+        "Daily Test"
+      ],
+      "spec": {
+        "episode_id": "what-if-an-incursion-happened-in-real-li",
+        "archetype": "vertical-drop",
+        "mechanic": "wind",
+        "seed": 1016,
+        "setting": "rooftop",
+        "theme": {
+          "sky": "#8EC9E8",
+          "far": "#7C8DA6",
+          "platform": "#3B4756",
+          "platform_top": "#E85D26",
+          "accent": "#F2C230",
+          "ink": "#22262B"
+        },
+        "collectible": {
+          "name": "star",
+          "color": "#F2C230"
+        },
+        "hazard": {
+          "type": "wind",
+          "label": "AIR DRAG",
+          "strength": 260
+        },
+        "question": "Fresh experiment synced automatically from @AgentTestedLab!",
+        "choices": [
+          "HOLDS UP / SAFE",
+          "FAILS / BREAKS FIRST"
+        ],
+        "correct_index": 0,
+        "correct_route": "upper",
+        "verdict_title": "Watch the Short to check the physics!",
+        "verdict_text": "Watch the Short for the full science, then run the level again.",
+        "wrong_consequence": "That path was the wrong prediction - head back and take the other route.",
+        "signs": [
+          "NEW TEST SITE",
+          "CHOOSE YOUR PATH = YOUR PREDICTION"
+        ],
+        "segments": 8,
+        "difficulty": 2,
+        "order": 16,
+        "world": 5,
+        "final_test": false
+      }
+    },
+    {
+      "id": "what-if-you-charge-your-phone-overnight-",
+      "video_id": "nt-Pn9hDJkg",
+      "template": "quiz",
+      "icon": "🧪",
+      "category": "New Short",
+      "title": "What if you charge your phone overnight every night?",
+      "short_title": "New Test",
+      "summary": "Fresh experiment synced automatically from @AgentTestedLab!",
+      "video_url": "https://www.youtube.com/shorts/nt-Pn9hDJkg",
+      "choices": [
+        "Holds up / Safe",
+        "Fails / Breaks first"
+      ],
+      "correct_index": 0,
+      "verdict_title": "Watch the Short to check the physics!",
+      "verdict_text": "Watch the Short for the full science, then run the level again.",
+      "stats": [
+        "Auto-synced",
+        "@AgentTestedLab",
+        "Daily Test"
+      ],
+      "spec": {
+        "episode_id": "what-if-you-charge-your-phone-overnight-",
+        "archetype": "vertical-drop",
+        "mechanic": "wind",
+        "seed": 1017,
+        "setting": "rooftop",
+        "theme": {
+          "sky": "#8EC9E8",
+          "far": "#7C8DA6",
+          "platform": "#3B4756",
+          "platform_top": "#E85D26",
+          "accent": "#F2C230",
+          "ink": "#22262B"
+        },
+        "collectible": {
+          "name": "star",
+          "color": "#F2C230"
+        },
+        "hazard": {
+          "type": "wind",
+          "label": "AIR DRAG",
+          "strength": 260
+        },
+        "question": "Fresh experiment synced automatically from @AgentTestedLab!",
+        "choices": [
+          "HOLDS UP / SAFE",
+          "FAILS / BREAKS FIRST"
+        ],
+        "correct_index": 0,
+        "correct_route": "lower",
+        "verdict_title": "Watch the Short to check the physics!",
+        "verdict_text": "Watch the Short for the full science, then run the level again.",
+        "wrong_consequence": "That path was the wrong prediction - head back and take the other route.",
+        "signs": [
+          "NEW TEST SITE",
+          "CHOOSE YOUR PATH = YOUR PREDICTION"
+        ],
+        "segments": 8,
+        "difficulty": 2,
+        "order": 17,
+        "world": 5,
+        "final_test": true
       }
     }
   ]
