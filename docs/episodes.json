@@ -6,7 +6,7 @@
     "url": "https://youtube.com/@agenttestedlab",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRCV1J-dvQ7Gko4dAy4Dd7Q"
   },
-  "updated_at": "2027-01-01T13:50:41Z",
+  "updated_at": "2027-01-02T13:39:05Z",
   "episodes": [
     {
       "id": "penny-drop",
@@ -634,6 +634,204 @@
         "difficulty": 2,
         "order": 17,
         "world": 5,
+        "final_test": true
+      }
+    },
+    {
+      "id": "what-if-every-toilet-in-a-skyscraper-flu",
+      "video_id": "piI4PTOSdyE",
+      "template": "quiz",
+      "icon": "🧪",
+      "category": "New Short",
+      "title": "What if every toilet in a skyscraper flushed at once?",
+      "short_title": "New Test",
+      "summary": "Fresh experiment synced automatically from @AgentTestedLab!",
+      "video_url": "https://www.youtube.com/shorts/piI4PTOSdyE",
+      "choices": [
+        "Holds up / Safe",
+        "Fails / Breaks first"
+      ],
+      "correct_index": 0,
+      "verdict_title": "Watch the Short to check the physics!",
+      "verdict_text": "Watch the Short for the full science, then run the level again.",
+      "stats": [
+        "Auto-synced",
+        "@AgentTestedLab",
+        "Daily Test"
+      ],
+      "spec": {
+        "episode_id": "what-if-every-toilet-in-a-skyscraper-flu",
+        "archetype": "cable-climb",
+        "mechanic": "heat",
+        "seed": 1018,
+        "setting": "highway",
+        "theme": {
+          "sky": "#8EC9E8",
+          "far": "#7C8DA6",
+          "platform": "#3B4756",
+          "platform_top": "#E85D26",
+          "accent": "#F2C230",
+          "ink": "#22262B"
+        },
+        "collectible": {
+          "name": "oil",
+          "color": "#F2C230"
+        },
+        "hazard": {
+          "type": "heat",
+          "label": "ENGINE HEAT",
+          "strength": 1
+        },
+        "question": "Fresh experiment synced automatically from @AgentTestedLab!",
+        "choices": [
+          "HOLDS UP / SAFE",
+          "FAILS / BREAKS FIRST"
+        ],
+        "correct_index": 0,
+        "correct_route": "upper",
+        "verdict_title": "Watch the Short to check the physics!",
+        "verdict_text": "Watch the Short for the full science, then run the level again.",
+        "wrong_consequence": "That path was the wrong prediction - head back and take the other route.",
+        "signs": [
+          "NEW TEST SITE",
+          "CHOOSE YOUR PATH = YOUR PREDICTION"
+        ],
+        "segments": 8,
+        "difficulty": 2,
+        "order": 18,
+        "world": 6,
+        "final_test": false
+      }
+    },
+    {
+      "id": "what-if-you-charge-your-phone-overnight--2",
+      "video_id": "50yw3sKVXJU",
+      "template": "quiz",
+      "icon": "🧪",
+      "category": "New Short",
+      "title": "What if you charge your phone overnight every night?",
+      "short_title": "New Test",
+      "summary": "Fresh experiment synced automatically from @AgentTestedLab!",
+      "video_url": "https://www.youtube.com/shorts/50yw3sKVXJU",
+      "choices": [
+        "Holds up / Safe",
+        "Fails / Breaks first"
+      ],
+      "correct_index": 0,
+      "verdict_title": "Watch the Short to check the physics!",
+      "verdict_text": "Watch the Short for the full science, then run the level again.",
+      "stats": [
+        "Auto-synced",
+        "@AgentTestedLab",
+        "Daily Test"
+      ],
+      "spec": {
+        "episode_id": "what-if-you-charge-your-phone-overnight--2",
+        "archetype": "vertical-drop",
+        "mechanic": "wind",
+        "seed": 1019,
+        "setting": "rooftop",
+        "theme": {
+          "sky": "#8EC9E8",
+          "far": "#7C8DA6",
+          "platform": "#3B4756",
+          "platform_top": "#E85D26",
+          "accent": "#F2C230",
+          "ink": "#22262B"
+        },
+        "collectible": {
+          "name": "star",
+          "color": "#F2C230"
+        },
+        "hazard": {
+          "type": "wind",
+          "label": "AIR DRAG",
+          "strength": 260
+        },
+        "question": "Fresh experiment synced automatically from @AgentTestedLab!",
+        "choices": [
+          "HOLDS UP / SAFE",
+          "FAILS / BREAKS FIRST"
+        ],
+        "correct_index": 0,
+        "correct_route": "lower",
+        "verdict_title": "Watch the Short to check the physics!",
+        "verdict_text": "Watch the Short for the full science, then run the level again.",
+        "wrong_consequence": "That path was the wrong prediction - head back and take the other route.",
+        "signs": [
+          "NEW TEST SITE",
+          "CHOOSE YOUR PATH = YOUR PREDICTION"
+        ],
+        "segments": 8,
+        "difficulty": 2,
+        "order": 19,
+        "world": 6,
+        "final_test": false
+      }
+    },
+    {
+      "id": "how-does-a-heat-exchanger-work-without-i",
+      "video_id": "ihPbYRcQ-Xk",
+      "template": "quiz",
+      "icon": "🧪",
+      "category": "New Short",
+      "title": "How does a heat exchanger work? Without it, engines cook",
+      "short_title": "New Test",
+      "summary": "Fresh experiment synced automatically from @AgentTestedLab!",
+      "video_url": "https://www.youtube.com/shorts/ihPbYRcQ-Xk",
+      "choices": [
+        "Holds up / Safe",
+        "Fails / Breaks first"
+      ],
+      "correct_index": 0,
+      "verdict_title": "Watch the Short to check the physics!",
+      "verdict_text": "Watch the Short for the full science, then run the level again.",
+      "stats": [
+        "Auto-synced",
+        "@AgentTestedLab",
+        "Daily Test"
+      ],
+      "spec": {
+        "episode_id": "how-does-a-heat-exchanger-work-without-i",
+        "archetype": "cable-climb",
+        "mechanic": "heat",
+        "seed": 1020,
+        "setting": "highway",
+        "theme": {
+          "sky": "#8EC9E8",
+          "far": "#7C8DA6",
+          "platform": "#3B4756",
+          "platform_top": "#E85D26",
+          "accent": "#F2C230",
+          "ink": "#22262B"
+        },
+        "collectible": {
+          "name": "oil",
+          "color": "#F2C230"
+        },
+        "hazard": {
+          "type": "heat",
+          "label": "ENGINE HEAT",
+          "strength": 1
+        },
+        "question": "Fresh experiment synced automatically from @AgentTestedLab!",
+        "choices": [
+          "HOLDS UP / SAFE",
+          "FAILS / BREAKS FIRST"
+        ],
+        "correct_index": 0,
+        "correct_route": "upper",
+        "verdict_title": "Watch the Short to check the physics!",
+        "verdict_text": "Watch the Short for the full science, then run the level again.",
+        "wrong_consequence": "That path was the wrong prediction - head back and take the other route.",
+        "signs": [
+          "NEW TEST SITE",
+          "CHOOSE YOUR PATH = YOUR PREDICTION"
+        ],
+        "segments": 8,
+        "difficulty": 2,
+        "order": 20,
+        "world": 6,
         "final_test": true
       }
     }
